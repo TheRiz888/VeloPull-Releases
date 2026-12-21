@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "download_url": "https://github.com/TheRiz888/VeloPull-Releases/releases/download/v1.0.1/VeloPull-Setup-v1.0.1.exe",
-  "sha256": "6D0F792F61D8B63F5AD98D61C31E6010E0293D4D757470F327C4DD7C35BD895D",
-  "notes": "Perbaikan tombol Update di Help & About, toast di atas modal, dan auto-relaunch setelah update.",
+  "version": "1.0.2",
+  "download_url": "https://github.com/TheRiz888/VeloPull-Releases/releases/download/v1.0.2/VeloPull-Setup-v1.0.2.exe",
+  "sha256": "2792B4FD9DC49A478CFBBBA92234563C18F8836AB013E1C074F0B4AF60518338",
+  "notes": "Ganti ikon toast LSS ke VP, perbarui teks notifikasi tray ke VeloPull, dan cegah unduhan lama browser memicu toast ulang saat startup.",
   "mandatory": false
 }
