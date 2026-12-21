@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "download_url": "https://github.com/TheRiz888/VeloPull-Releases/releases/download/v1.0.0/VeloPull-Setup-v1.0.0.exe",
-  "sha256": "",
-  "notes": "Rilis perdana VeloPull v1.0.0.",
+  "version": "1.0.1",
+  "download_url": "https://github.com/TheRiz888/VeloPull-Releases/releases/download/v1.0.1/VeloPull-Setup-v1.0.0.exe",
+  "sha256": "F2E359C919EAC700ECBFBF31EB301AA19828CF547C3D77B69C8755242AF4151E",
+  "notes": "Tes OTA: Perbaikan urutan toast notifikasi dan alur koneksi browser.",
   "mandatory": false
 }
