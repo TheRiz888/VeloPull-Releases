@@ -1,7 +1,7 @@
 {
   "version": "1.0.3",
   "download_url": "https://github.com/TheRiz888/VeloPull-Releases/releases/download/v1.0.3/VeloPull-Setup-v1.0.3.exe",
-  "sha256": "4C1E61799EFB2C38410A938075240A353E661F0EC66E4268DF405DD35A0699B3",
-  "notes": "Perbaikan bug dan peningkatan stabilitas.",
+  "sha256": "A4DFD212EF4DE8FAA669A9149D96832C16DC2C00A7448D7B6FCA2B1B707CC394",
+  "notes": "Fast-path unduhan file biasa, sortir folder kategori Downloads/VeloPull, toast bisa diklik langsung buka Queue, permalink feed IG/TikTok, Audio Converter FFmpeg, audio tanpa auto-convert MP3, dan hardening keamanan lisensi/API lokal.",
   "mandatory": false
 }
